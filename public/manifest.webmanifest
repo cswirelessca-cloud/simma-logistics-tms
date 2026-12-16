@@ -1,0 +1,16 @@
+{
+  "name": "Simma Logistics CrossBorder Dispatch",
+  "short_name": "Simma TMS",
+  "description": "Cross-border dispatch operations for Simma Logistics",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "/Simma_Logistics.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
